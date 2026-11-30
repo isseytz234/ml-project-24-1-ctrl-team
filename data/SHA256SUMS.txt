@@ -1,0 +1,3 @@
+2fd3e643c069e40cfff2cf01c12218cd8381a51e967154a4e891e467373c7dce  data/README.md
+96bf3b4a8c3d9c2f6df69a089511f37d466a35ce09fe05d40b04871bf72a4e59  data/brent_raw.csv
+95d6b8dc8af5587b6c218ce0cf25a8ef4203c28bbeacdf60a6083934d62c5fc8  data/brent_source.xlsx
