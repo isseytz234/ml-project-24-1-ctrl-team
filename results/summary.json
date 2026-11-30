@@ -1,0 +1,39 @@
+{
+  "raw_rows": 4309,
+  "model_rows": 4289,
+  "train_rows": 3431,
+  "test_rows": 858,
+  "date_min": "2010-01-04",
+  "date_max": "2026-09-08",
+  "train_end": "2023-05-12",
+  "test_start": "2023-05-15",
+  "selected_by_cv": "LinearRegression",
+  "selected_test_mae": 1.3207317460515773,
+  "baseline_test_mae": 1.3274242424242424,
+  "improvement_pct": 0.5041716249239784,
+  "best_params": {
+    "LinearRegression": {
+      "model__fit_intercept": true
+    },
+    "KNN": {
+      "model__n_neighbors": 5,
+      "model__weights": "distance"
+    },
+    "DecisionTree": {
+      "model__max_depth": 8,
+      "model__min_samples_leaf": 15
+    }
+  },
+  "source_csv_sha256": "96bf3b4a8c3d9c2f6df69a089511f37d466a35ce09fe05d40b04871bf72a4e59",
+  "mae_difference_ci95": [
+    0.0002866079513080552,
+    0.013672670191304522
+  ],
+  "mae_difference": 0.00669249637266504,
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.9.1"
+  }
+}

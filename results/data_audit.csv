@@ -1,0 +1,8 @@
+﻿,тип,пропуски,доля_пропусков_%
+date,datetime64[ns],0,0.0
+oil_price_close,float64,0,0.0
+oil_price_lag1,float64,1,0.023207240659085637
+oil_price_lag7,float64,7,0.16245068461359943
+trading_volume,float64,2,0.046414481318171275
+usd_index,float64,0,0.0
+opec_production,float64,0,0.0

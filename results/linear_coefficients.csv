@@ -1,0 +1,10 @@
+,coefficient
+num__oil_price_lag1,25.072361517882996
+num__oil_price_lag7,0.4316088627945179
+num__log_volume_lag1,0.04844409443284819
+num__return_lag1,0.02339801013881396
+num__volatility20,-0.018083999755580785
+cat__weekday_Monday,-0.159758824250781
+cat__weekday_Thursday,-0.09923938313654385
+cat__weekday_Tuesday,-0.11100049361100525
+cat__weekday_Wednesday,-0.04079973038101031

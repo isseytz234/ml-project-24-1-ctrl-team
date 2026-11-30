@@ -1,0 +1,10 @@
+,mean_abs_shap
+cat__weekday_Wednesday,0.01306597076943581
+num__return_lag1,0.01682576531131304
+num__volatility20,0.017284261412792
+cat__weekday_Thursday,0.031798459955209475
+cat__weekday_Tuesday,0.03576029745681609
+num__log_volume_lag1,0.04756592615732039
+cat__weekday_Monday,0.051161932625432345
+num__oil_price_lag7,0.14467188349600899
+num__oil_price_lag1,8.503394920262329

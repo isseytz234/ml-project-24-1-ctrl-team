@@ -1,0 +1,4 @@
+model,CV_MAE,params
+LinearRegression,1.0898512225764256,{'model__fit_intercept': True}
+DecisionTree,4.7754857825726384,"{'model__max_depth': 8, 'model__min_samples_leaf': 15}"
+KNN,7.430782522836109,"{'model__n_neighbors': 5, 'model__weights': 'distance'}"

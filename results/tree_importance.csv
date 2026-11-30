@@ -1,0 +1,10 @@
+,importance
+num__oil_price_lag1,0.9996393046623963
+num__oil_price_lag7,6.238024940137211e-05
+num__log_volume_lag1,7.866441809250577e-05
+num__return_lag1,8.505222557278635e-05
+num__volatility20,0.00011548151072010754
+cat__weekday_Monday,6.8983590923281864e-06
+cat__weekday_Thursday,0.0
+cat__weekday_Tuesday,1.221857472480361e-05
+cat__weekday_Wednesday,0.0
