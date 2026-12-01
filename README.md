@@ -12,7 +12,7 @@
 
 | Участник | Роль | GitHub |
 |---|---|---|
-| Искак Сеитжан | Лидер, README, интеграция | [isseytz234](https://github.com/isseytz234) |
+
 | Камал Димаш | EDA | [11dreamz11](https://github.com/11dreamz11) |
 | Ушуров Мансур | Предобработка | [Mans123321](https://github.com/Mans123321) |
 | Иванов Владимир | Модели и GridSearchCV | Логин ещё не указан |
